@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.bg{
+@apply bg-gray-200;
+}
+
+.bigger-c{
+@apply   flex justify-center items-center h-screen;
+}
+
+.contain {
+@apply bg-white w-[450px] shadow-md h-[375px] rounded-md;
+}
+
+h1{
+@apply text-center p-3 text-2xl font-sans font-bold underline decoration-purple-400;
+}
+
+h2{
+@apply font-semibold font-sans text-lg p-2 indent-6;
+}
+
+button{
+@apply bg-gray-200 w-[400px] p-2 rounded-md mt-5 ml-6 transition duration-300;
+}
+
+button:hover{
+@apply bg-purple-400;
+}
+
+.tscore{
+@apply capitalize text-4xl
+}
+
+.snum{
+@apply font-bold text-9xl
+}
+
+.reset{
+@apply font-semibold
+}
