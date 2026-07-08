@@ -11,7 +11,7 @@
 }
 
 .contain {
-@apply bg-white w-[450px] shadow-md h-[375px] rounded-md;
+@apply bg-white w-[450px] shadow-md h-[375px] rounded-md sm: w-[325px] h-[250px];
 }
 
 h1{
